@@ -394,7 +394,3 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 ---
 
 Last updated: May 2025
-
----
-
-Last updated: May 2026
