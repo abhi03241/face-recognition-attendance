@@ -32,7 +32,7 @@ class DatabaseManager:
     def initialize_pool(cls, minconn: int = 1, maxconn: int = 10):
         """Initialize the connection pool"""
         if cls._pool is None:
-            cls._pool = ConnectionPool(conninfo=cls._dsn(), min_size=minconn, kwargs={"check_same_thread": False}, max_size=maxconn)
+            cls._pool = ConnectionPool(conninfo=cls._dsn(), min_size=minconn, kwargs={"check_same_thread": False}, kwargs={"check_same_thread": False}, max_size=maxconn)
 
     @classmethod
     def get_connection(cls):
